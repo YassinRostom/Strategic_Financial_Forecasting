@@ -1,0 +1,3 @@
+:: Deactivate (venv) virtual environment
+call venv\Scripts\deactivate.bat
+echo deactivate venv...
